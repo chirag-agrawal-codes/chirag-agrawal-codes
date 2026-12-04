@@ -1,5 +1,7 @@
 # Hi, I'm Chirag Kumar Agrawal! 👋
-
+<div align="center">
+  <img src="profile-banner.png" width="100%" />
+</div>
 ### 🎓 About Me
 - B.Tech Computer Science Engineering Student
 - Interested in Software Development
