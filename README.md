@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Chirag Kumar Agrawal! 👋
 
-<!--
-**chirag-agrawal-codes/chirag-agrawal-codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 About Me
+- B.Tech Computer Science Engineering Student
+- Interested in Software Development
+- Learning Programming and Data Structures
+- Exploring Web Development and Artificial Intelligence
 
-Here are some ideas to get you started:
+### 💻 Technical Skills
+- Languages: C, C++, Python, Java
+- Web Development: HTML, CSS, JavaScript
+- Database: MySQL
+- Tools: Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 My Goals
+- Build real-world projects
+- Improve problem-solving skills
+- Practice Data Structures and Algorithms
+- Contribute to Open Source
+
+### 📂 My Projects
+Coming Soon! Stay Tuned.
+
+### 📫 Connect With Me
+- LinkedIn: www.linkedin.com/in/chirag-kumar-agrawal
+- GitHub: https://github.com/chirag-agrawal-codes
