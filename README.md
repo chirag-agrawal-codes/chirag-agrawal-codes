@@ -2,6 +2,9 @@
 <div align="center">
   <img src="profile-banner.png" width="100%" />
 </div>
+<div align="center">
+  <img src="profile-banner2.png" width="100%" alt="Chirag Kumar Agrawal - B.Tech CSE Student"/>
+</div>
 ### 🎓 About Me
 - B.Tech Computer Science Engineering Student
 - Interested in Software Development
